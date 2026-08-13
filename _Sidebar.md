@@ -18,7 +18,7 @@
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)**
 * **[Leaderboards & Match History](Leaderboards-&-Match-History)**
 
-### 🔐 **Features & Security**
+### 🔐 **Interaction & Security**
 * **[Authentication & Security](Authentication-&-Security)**
 * **[Discussions & Messaging](Discussions-&-Messaging)**
 * **[Internationalization & a11y](Internationalization-&-Accessibility)**
