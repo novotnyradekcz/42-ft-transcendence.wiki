@@ -16,7 +16,6 @@
 
 ### 🎮 **Gaming & AI**
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)**
-* **[AI Opponent Implementation](AI-Opponent-Implementation)**
 * **[Leaderboards & Match History](Leaderboards-&-Match-History)**
 
 ### 🔐 **Features & Security**
