@@ -22,7 +22,7 @@ Welcome to the official technical documentation and developer wiki for **`ft_tra
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)** — ASCII game engine architecture, Wasmoon (Lua in WASM) execution sandbox, and game state sync.
 * **[Leaderboards & Match History](Leaderboards-&-Match-History)** — Match tracking, player progression, achievements system, and global leaderboards.
 
-### 🔐 Security & Features
+### 🔐 User Interaction & Security Features
 * **[Authentication & Security](Authentication-&-Security)** — Session management, JWT integration, Argon2 password hashing, OAuth 2.0 (42, GitHub, Google), and 2FA (TOTP).
 * **[Discussions & Messaging](Discussions-&-Messaging)** — Public Bulletin Board discussions, direct messaging system, and real-time notification engine.
 * **[Internationalization & Accessibility](Internationalization-&-Accessibility)** — Multi-language engine (3 languages switcher) and WCAG 2.1 AA accessibility implementation.
