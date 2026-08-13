@@ -14,7 +14,7 @@
 * **[Frontend Architecture](Frontend-Architecture)**
 * **[Real-Time & WebSockets](Real-Time-&-WebSockets)**
 
-### 🎮 **Gaming & AI**
+### 🎮 **Gaming**
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)**
 * **[Leaderboards & Match History](Leaderboards-&-Match-History)**
 
