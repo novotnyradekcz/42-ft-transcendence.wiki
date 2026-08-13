@@ -18,9 +18,8 @@ Welcome to the official technical documentation and developer wiki for **`ft_tra
 * **[Frontend Architecture](Frontend-Architecture)** — React 19 + TypeScript frontend, custom UNIX terminal engine, router setup, and component hierarchy.
 * **[Real-Time & WebSockets](Real-Time-&-WebSockets)** — Actix-ws implementation, event broadcasting, connection state handling, and online user status tracking.
 
-### 🎮 Gaming & AI Systems
+### 🎮 Gaming System
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)** — ASCII game engine architecture, Wasmoon (Lua in WASM) execution sandbox, and game state sync.
-* **[AI Opponent Implementation](AI-Opponent-Implementation)** — Heuristic algorithm, simulation of human-like behavior, and difficulty level configurations.
 * **[Leaderboards & Match History](Leaderboards-&-Match-History)** — Match tracking, player progression, achievements system, and global leaderboards.
 
 ### 🔐 Security & Features
