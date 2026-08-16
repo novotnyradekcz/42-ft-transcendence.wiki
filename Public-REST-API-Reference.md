@@ -1,10 +1,10 @@
-# 🌐 Public REST API Reference
+# Public REST API Reference
 
 This page provides the complete technical documentation for the **`ft_transcendence` (FT_BBS)** REST API, including authentication headers, request/response models, and endpoint catalogs.
 
 ---
 
-## 🔒 API Authentication & Base URL
+## API Authentication & Base URL
 
 All REST API endpoints are served under the `/api` prefix and proxied through Nginx:
 
@@ -20,7 +20,7 @@ Authorization: Bearer <base64_encoded_access_token>
 
 ---
 
-## 🔑 1. User & Authentication Endpoints (`/users`)
+## 1. User & Authentication Endpoints (`/users`)
 
 ### 1.1 Register User
 Creates a new user account.
@@ -103,7 +103,7 @@ Revokes the current access token and refresh token, adding both to the server-si
 
 ---
 
-## 🎮 2. Games & Leaderboards Endpoints (`/games`)
+## 2. Games & Leaderboards Endpoints (`/games`)
 
 ### 2.1 List Uploaded Games
 * **Endpoint**: `GET /games/show`
@@ -152,7 +152,7 @@ Uploads a custom ASCII game script authored in Lua 5.4.
 
 ---
 
-## 💬 3. Discussions Endpoints (`/discussions`)
+## 3. Discussions Endpoints (`/discussions`)
 
 ### 3.1 List Discussion Threads
 * **Endpoint**: `GET /discussions/show`
@@ -193,7 +193,7 @@ Uploads a custom ASCII game script authored in Lua 5.4.
 
 ---
 
-## 📬 4. Direct Mail Endpoints (`/mail`)
+## 4. Direct Mail Endpoints (`/mail`)
 
 ### 4.1 Get User Inbox & Outbox
 * **Endpoint**: `GET /mail/show?userId={id}`
@@ -216,7 +216,7 @@ Uploads a custom ASCII game script authored in Lua 5.4.
 
 ---
 
-## ⚠️ Standard Error Responses
+## Standard Error Responses
 
 When an error occurs, endpoints return a JSON object with a descriptive message:
 
