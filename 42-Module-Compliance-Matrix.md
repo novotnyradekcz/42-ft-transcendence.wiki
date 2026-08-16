@@ -1,12 +1,12 @@
-# 📋 42 Module Compliance Matrix
+# 42 Module Compliance Matrix
 
 This document provides the formal **42 Curriculum Module Compliance Matrix** for **`ft_transcendence` (FT_BBS)**, outlining the Major and Minor modules selected, implementation justifications, points tally, and team member responsibilities.
 
 ---
 
-## 📑 Module Breakdown & Justifications
+## Module Breakdown & Justifications
 
-### 🌐 1. Web Modules
+### 1. Web Modules
 
 | Module Name | Type | Justification & Implementation Details | Team Member(s) |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 
 ---
 
-### 🌐 2. Accessibility & Internationalization Modules
+### 2. Accessibility & Internationalization Modules
 
 | Module Name | Type | Justification & Implementation Details | Team Member(s) |
 | :--- | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 
 ---
 
-### 🔐 3. User Management Modules
+### 3. User Management Modules
 
 | Module Name | Type | Justification & Implementation Details | Team Member(s) |
 | :--- | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 
 ---
 
-### 🎮 4. Gaming Modules
+### 4. Gaming Modules
 
 | Module Name | Type | Justification & Implementation Details | Team Member(s) |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 
 ---
 
-## 👥 Individual Team Member Matrix
+## Individual Team Member Roles & Contributions
 
 | Team Member | Login | Primary Role | Assigned Modules & Components |
 | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Review setup instructions in **[Installation & Setup](Installation-&-Setup)**.
 * Explore the system architecture in **[Architecture Overview](Architecture-Overview)**.
 * Check out contribution guidelines in **[Contributing Guide](Contributing-Guide)**.
