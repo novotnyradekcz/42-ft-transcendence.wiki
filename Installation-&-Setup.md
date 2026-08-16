@@ -1,10 +1,10 @@
-# 🚀 Installation & Setup
+# Installation & Setup
 
 This guide provides step-by-step instructions for installing, configuring, and running **`ft_transcendence` (FT_BBS)** in both local development and production environments.
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before running the application, ensure your environment meets the following software requirements:
 
@@ -50,7 +50,7 @@ ENVIRONMENT=local
 
 ---
 
-## 🐳 Running with Docker (Recommended)
+## Running with Docker (Recommended)
 
 The entire application stack—Nginx Reverse Proxy, React 19 Frontend, Rust Actix-web Backend, and PostgreSQL 17 Database—can be managed using `make` targets from the project root.
 
@@ -76,7 +76,7 @@ Once the containers report healthy status:
 
 ---
 
-## 🔑 Default Seeded Test Accounts
+## Default Seeded Test Accounts
 
 Upon backend container startup, database migrations are run automatically and default test accounts are seeded into the database if they do not already exist:
 
@@ -88,7 +88,7 @@ Upon backend container startup, database migrations are run automatically and de
 
 ---
 
-## 🛠️ Stack Management Commands
+## Stack Management Commands
 
 The project includes a helper `Makefile` to simplify common operations:
 
@@ -105,7 +105,7 @@ The project includes a helper `Makefile` to simplify common operations:
 
 ---
 
-## 🌐 Production Deployment (Let's Encrypt SSL)
+## Production Deployment (Let's Encrypt SSL)
 
 For production deployment on a remote server with a valid domain name (e.g. `transcendence.spaceorange.eu`):
 
@@ -138,7 +138,7 @@ In production mode, Nginx uses `nginx.production.conf` and mounts the host `/etc
 
 ---
 
-## 🧪 Local Host Development (Without Docker)
+## Local Host Development (Without Docker)
 
 If you prefer developing natively on your host machine:
 
@@ -169,7 +169,7 @@ cargo run
 
 ---
 
-## ❓ Troubleshooting & Common Issues
+## Troubleshooting & Common Issues
 
 ### 1. Database Connection Failure on Startup
 * **Symptom**: Server container crashes or retries connection.
