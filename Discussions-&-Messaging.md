@@ -1,10 +1,10 @@
-# 💬 Discussions & Messaging
+# Discussions & Messaging
 
-This page documents the social communication infrastructure in **`ft_transcendence` (FT_BBS)**, including the **Public Bulletin Board Discussions** engine and the **Private Direct Mail** system.
+This page documents the social communication infrastructure in **`ft_transcendence` (FT_BBS)**, including the **Public Bulletin Board Discussions** and the **Private Direct Mail** system.
 
 ---
 
-## 🏛️ System Overview
+## System Overview
 
 Inspired by classic 1980s Bulletin Board Systems, `ft_transcendence` provides two complementary messaging paradigms:
 
@@ -29,17 +29,17 @@ flowchart TD
 
 ---
 
-## 📢 Public Bulletin Board Discussions
+## Public Bulletin Board Discussions
 
 Public discussions operate like traditional BBS forum boards. Any registered user can create a topic thread or post replies to existing threads.
 
-### 🗄️ Database Tables (`ftt_discussions` & `ftt_posts`)
+### Database Tables (`ftt_discussions` & `ftt_posts`)
 * **`ftt_discussions`**: Stores topic metadata (`id`, `name`, `info`, `image`, `n_posts`).
 * **`ftt_posts`**: Stores individual messages (`id`, `author`, `discussion_id`, `name`, `perex`, `body`, `images`).
 
 ---
 
-### 🌐 API Endpoints (`/api/discussions`)
+### API Endpoints (`/api/discussions`)
 
 | Method | Endpoint | Authorization | Description |
 | :--- | :--- | :--- | :--- |
@@ -65,16 +65,16 @@ Public discussions operate like traditional BBS forum boards. Any registered use
 
 ---
 
-## 📬 Private Mail & Direct Messaging
+## Private Mail & Direct Messaging
 
 The Mail system provides asynchronous, non-live point-to-point messaging between registered platform users.
 
-### 🗄️ Database Table (`ftt_mail`)
+### Database Table (`ftt_mail`)
 Stores private messages between sender and recipient (`id`, `sender`, `recipient`, `title`, `body`, `images`).
 
 ---
 
-### 🌐 API Endpoints (`/api/mail`)
+### API Endpoints (`/api/mail`)
 
 | Method | Endpoint | Authorization | Description |
 | :--- | :--- | :--- | :--- |
@@ -93,7 +93,7 @@ Stores private messages between sender and recipient (`id`, `sender`, `recipient
 
 ---
 
-## 🖥️ Terminal Commands Reference
+## Terminal Commands Reference
 
 Both communication channels are fully integrated into the terminal shell interface:
 
@@ -107,7 +107,7 @@ Both communication channels are fully integrated into the terminal shell interfa
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn about i18n & Accessibility in **[Internationalization & Accessibility](Internationalization-&-Accessibility)**.
 * Check out the REST API reference in **[Public REST API Reference](Public-REST-API-Reference)**.
 * Check out the 42 compliance matrix in **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)**.
