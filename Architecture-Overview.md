@@ -1,10 +1,10 @@
-# 🏗️ Architecture Overview
+# Architecture Overview
 
-This page provides an in-depth breakdown of the **`ft_transcendence` (FT_BBS)** system architecture, container topology, data flow, real-time messaging, and core security design.
+This page provides a breakdown of the **`ft_transcendence` (FT_BBS)** system architecture, container topology, data flow, real-time messaging, and core security design.
 
 ---
 
-## 📐 System Topology & Container Architecture
+## System Topology & Container Architecture
 
 The application is built using a microservices-inspired multi-container topology orchestrated via **Docker Compose** and **Nginx**.
 
@@ -54,7 +54,7 @@ flowchart TB
 
 ---
 
-## 🔌 Core Components Breakdown
+## Core Components Breakdown
 
 ### 1. Reverse Proxy & Edge Layer (Nginx)
 * **Ports**: `80` (HTTP redirect) and `443` (HTTPS)
@@ -97,7 +97,7 @@ flowchart TB
 
 ---
 
-## 🔄 Data Flow & Communication Patterns
+## Data Flow & Communication Patterns
 
 ### A. REST API Communication Flow
 ```mermaid
@@ -146,7 +146,7 @@ sequenceDiagram
 
 ---
 
-## 🔐 Security Architecture
+## Security Architecture
 
 1. **Stateless JWT + Revocation Blacklist**:
    * Short-lived Access Tokens (10 minutes expiry).
@@ -162,7 +162,7 @@ sequenceDiagram
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Detailed backend breakdown in **[Backend Architecture](Backend-Architecture)**.
 * Detailed frontend breakdown in **[Frontend Architecture](Frontend-Architecture)**.
 * WebSocket details in **[Real-Time & WebSockets](Real-Time-&-WebSockets)**.
