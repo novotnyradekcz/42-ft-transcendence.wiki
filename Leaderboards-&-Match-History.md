@@ -1,14 +1,14 @@
-# 🏆 Leaderboards & Match History
+# Leaderboards & Match History
 
 ---
 
-## 📊 Overview
+## Overview
 
-The Game Statistics module tracks player performance across 1v1 multiplayer matches, records detailed match logs into PostgreSQL, and generates dynamic global player rankings.
+The Game Statistics module tracks player performance across 1v1 multiplayer matches, records match logs into PostgreSQL, and generates global player rankings.
 
 ---
 
-## 🗄️ Database Schema (`ftt_game_history`)
+## Database Schema (`ftt_game_history`)
 
 Match records are stored in table `ftt_game_history` via Diesel ORM:
 
@@ -39,7 +39,7 @@ erDiagram
 
 ---
 
-## 🌐 API Endpoints Catalog
+## API Endpoints Catalog
 
 ### 1. User Match History (`GET /api/games/history`)
 Returns chronological match history for a specified user ID.
@@ -95,7 +95,7 @@ Aggregates all match records across the platform, calculates statistics per play
 
 ---
 
-## 🧮 Ranking & Statistics Algorithm
+## Ranking & Statistics Algorithm
 
 The backend calculates global rankings dynamically in `server/src/model/games.rs`:
 
@@ -110,7 +110,7 @@ The backend calculates global rankings dynamically in `server/src/model/games.rs
 
 ---
 
-## 🖥️ Terminal UI Views & Commands
+## Terminal UI Views & Commands
 
 Two dedicated terminal pages display statistics within the vintage BBS aesthetic:
 
@@ -121,7 +121,7 @@ Two dedicated terminal pages display statistics within the vintage BBS aesthetic
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn about authentication in **[Authentication & Security](Authentication-&-Security)**.
 * Learn about internationalization in **[Internationalization & Accessibility](Internationalization-&-Accessibility)**.
 * Check out the 42 compliance breakdown in **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)**.
