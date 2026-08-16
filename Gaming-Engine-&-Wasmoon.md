@@ -1,10 +1,10 @@
-# 🎮 Gaming Engine & Wasmoon
+# Gaming Engine & Wasmoon
 
 This document details the **`ft_transcendence` (FT_BBS)** retro ASCII gaming engine, WebSockets matchmaking lobby, and client-side **Wasmoon (Lua in WebAssembly)** execution sandbox.
 
 ---
 
-## 🕹️ System Architecture Overview
+## System Architecture Overview
 
 The gaming engine uses a hybrid client/server architecture combining a **Rust Actix-ws Lobby Manager** with a **Client-Side Wasmoon (Lua 5.4 WASM)** execution sandbox.
 
@@ -33,7 +33,7 @@ flowchart TB
 
 ---
 
-## 📟 ASCII Grid Renderer
+## ASCII Grid Renderer
 
 Games render within a retro 1980s 40x20 cell ASCII matrix inside the terminal UI:
 
@@ -53,7 +53,7 @@ type Cell = {
 
 ---
 
-## 🌙 Wasmoon (Lua in WebAssembly) Integration
+## Wasmoon (Lua in WebAssembly) Integration
 
 Each game match initializes an isolated Lua 5.4 virtual machine inside WebAssembly using **Wasmoon** ([GamePlayPage.tsx](file:///Users/rano/Documents/Other/42/ft_transcendence/42-ft-transcendence/frontend/src/pages/GamePlayPage.tsx)):
 
@@ -84,7 +84,7 @@ Custom Lua game scripts implement hooks that JavaScript triggers during gameplay
 
 ---
 
-## ⚔️ WebSocket Matchmaking & Lobby Protocol
+## WebSocket Matchmaking & Lobby Protocol
 
 Matchmaking is managed by `Lobby` ([server/src/games/mod.rs](file:///Users/rano/Documents/Other/42/ft_transcendence/42-ft-transcendence/server/src/games/mod.rs)) over `/api/games/play/ws`.
 
@@ -118,7 +118,7 @@ sequenceDiagram
 
 ---
 
-## 📤 Custom Game Script Uploads
+## Custom Game Script Uploads
 
 Users can create and upload their own custom ASCII games using Lua 5.4 scripts:
 
@@ -134,6 +134,6 @@ Users can create and upload their own custom ASCII games using Lua 5.4 scripts:
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Check out progression & stats in **[Leaderboards & Match History](Leaderboards-&-Match-History)**.
 * View REST API reference in **[Public REST API Reference](Public-REST-API-Reference)**.
