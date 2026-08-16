@@ -1,10 +1,10 @@
-# ⚙️ Backend Architecture
+# Backend Architecture
 
 This document provides a comprehensive overview of the **`ft_transcendence` (FT_BBS)** backend architecture built with **Rust** and **Actix-web 4**.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Library / Tool | Version | Purpose |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ This document provides a comprehensive overview of the **`ft_transcendence` (FT_
 
 ---
 
-## 📂 Source Code Layout (`server/src`)
+## Source Code Layout (`server/src`)
 
 ```text
 server/src/
@@ -50,7 +50,7 @@ server/src/
 
 ---
 
-## 🧠 Shared Application State (`Arc<AppState>`)
+## Shared Application State (`Arc<AppState>`)
 
 The server uses a thread-safe shared state object wrapped in `Arc<AppState>` and registered with Actix-web via `.app_data(Data::new(state.clone()))`.
 
@@ -76,7 +76,7 @@ struct AppState {
 
 ---
 
-## 🔐 Security & Authentication Engine
+## Security & Authentication
 
 Authentication is powered by custom middleware (`AuthMiddleware`) enforcing stateless JWT token validation wrapped in Actix-web's `SecurityTransform`.
 
@@ -111,7 +111,7 @@ flowchart TD
 
 ---
 
-## 🗄️ Database ORM & Schema (`schema.rs`)
+## Database ORM & Schema (`schema.rs`)
 
 The system uses **Diesel ORM** with automatic migrations executed on startup via `diesel_migrations::embed_migrations!`.
 
@@ -175,7 +175,7 @@ erDiagram
 
 ---
 
-## ⚡ WebSocket Services
+## WebSocket Services
 
 The backend exposes two real-time WebSocket endpoints:
 
@@ -192,7 +192,7 @@ The backend exposes two real-time WebSocket endpoints:
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Detailed frontend architecture in **[Frontend Architecture](Frontend-Architecture)**.
 * Detailed WebSocket engine in **[Real-Time & WebSockets](Real-Time-&-WebSockets)**.
 * REST API endpoints catalog in **[Public REST API Reference](Public-REST-API-Reference)**.
