@@ -1,10 +1,10 @@
-# ⚡ Real-Time & WebSockets
+# Real-Time & WebSockets
 
 This page documents the real-time messaging architecture, WebSocket authentication handshake, exponential backoff reconnects, and event channels in **`ft_transcendence` (FT_BBS)**.
 
 ---
 
-## 🛰️ Architecture Overview
+## Architecture Overview
 
 The system uses **Actix-ws** (`actix-ws`) on the Rust backend and custom React hooks (`useWebSocket`) on the frontend to provide low-latency, bidirectional real-time streaming.
 
@@ -37,7 +37,7 @@ sequenceDiagram
 
 ---
 
-## 🔐 Subprotocol Authentication Handshake
+## Subprotocol Authentication Handshake
 
 ### The Challenge
 The standard HTML5 `WebSocket` browser API does not permit adding custom HTTP headers (such as `Authorization: Bearer <token>`) during the initial HTTP upgrade handshake.
@@ -63,7 +63,7 @@ Credentials ride along inside the standard `Sec-WebSocket-Protocol` header forma
 
 ---
 
-## 🔁 Exponential Backoff & Reconnection Engine
+## Exponential Backoff & Reconnection Engine
 
 The client uses a custom React hook `useWebSocket` that handles connection drops, unexpected socket teardowns, and automatic retries using **Exponential Backoff**:
 
@@ -83,7 +83,7 @@ const delay = Math.min(
 
 ---
 
-## 📡 WebSocket Endpoint Channels
+## WebSocket Endpoint Channels
 
 ### 1. User Online Presence Channel (`/api/status`)
 * **Backend Handler**: `status_ws` ([server/src/status/mod.rs](file:///Users/rano/Documents/Other/42/ft_transcendence/42-ft-transcendence/server/src/status/mod.rs))
@@ -105,7 +105,7 @@ const delay = Math.min(
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn about the Lua game sandbox in **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)**.
 * Check out the security details in **[Authentication & Security](Authentication-&-Security)**.
 * View REST API reference in **[Public REST API Reference](Public-REST-API-Reference)**.
