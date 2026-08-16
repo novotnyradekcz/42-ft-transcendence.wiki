@@ -1,10 +1,10 @@
-# ⚡ Quickstart Guide
+# Quickstart Guide
 
 Get **`ft_transcendence` (FT_BBS)** up and running on your machine in under **2 minutes**.
 
 ---
 
-## ⏱️ 3-Step Launch
+## 3-Step Launch
 
 ### 1. Clone & Navigate
 Clone the repository and move to the project directory:
@@ -33,7 +33,7 @@ Open your browser and navigate to:
 
 ---
 
-## 🔑 Quick Login with Seeded Accounts
+## Quick Login with Seeded Accounts
 
 The backend automatically seeds three pre-configured test users on startup:
 
@@ -45,7 +45,7 @@ The backend automatically seeds three pre-configured test users on startup:
 
 ---
 
-## 🖥️ Terminal UI Quick Reference
+## Terminal UI Quick Reference
 
 Once logged in, you can interact with the app using mouse clicks or typing commands into the vintage UNIX terminal interface:
 
@@ -66,7 +66,7 @@ Once logged in, you can interact with the app using mouse clicks or typing comma
 
 ---
 
-## 🛠️ Essential Developer Commands
+## Essential Developer Commands
 
 Use the project `Makefile` to quickly manage your environment:
 
@@ -89,7 +89,7 @@ make fclean
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn how the architecture is designed in **[Architecture Overview](Architecture-Overview)**.
 * Check out the REST API endpoints in **[Public REST API Reference](Public-REST-API-Reference)**.
 * Review the 42 subject requirements matrix in **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)**.
