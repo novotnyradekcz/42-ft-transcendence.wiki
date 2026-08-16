@@ -1,40 +1,40 @@
-# 📟 Welcome to the FT_BBS (ft_transcendence) Wiki
+# Welcome to the FT_BBS (ft_transcendence) Wiki
 
-> **FT_BBS (Forty-Two Bulletin Board System)** is a full-stack social gaming platform inspired by the classic Bulletin Board Systems of the 1980s. Built for the 42 curriculum, it features a retro UNIX terminal interface, real-time multiplayer ASCII gaming powered by WebSockets and Lua/WASM, direct messaging, user discussions, OAuth2/2FA authentication, and full WCAG 2.1 AA accessibility compliance.
+> **FT_BBS (Forty-Two Bulletin Board System)** is a social platform inspired by the classic Bulletin Board Systems of the 1980s. It features a retro UNIX terminal interface, real-time multiplayer ASCII games powered by WebSockets and Lua/WASM, direct messaging, user discussions, OAuth2 authentication, and accessibility features. It was built as the final group project in the 42 Prague core curriculum, ft_transcendence.
 
 ---
 
-## 🗺️ Wiki Navigation
+## Wiki Navigation
 
 Welcome to the official technical documentation and developer wiki for **`ft_transcendence`**. Use the links below to navigate through the wiki pages:
 
-### 🚀 Getting Started
+### Getting Started
 * **[Installation & Setup](Installation-&-Setup)** — Prerequisites, Docker Compose execution, environment variables, local HTTPS setup, and seeded test accounts.
 * **[Quickstart Guide](Quickstart-Guide)** — Rapid developer setup, building, and basic troubleshooting commands (`make up`, `make full`, `make fclean`).
 
-### 🏗️ Architecture & Core Engine
+### Architecture & Core Features
 * **[Architecture Overview](Architecture-Overview)** — System architecture, container topology, Nginx reverse proxy, and data flow.
 * **[Backend Architecture](Backend-Architecture)** — Rust Actix-web server structure, routing layer, Diesel ORM, PostgreSQL schema, and security middleware.
 * **[Frontend Architecture](Frontend-Architecture)** — React 19 + TypeScript frontend, custom UNIX terminal engine, router setup, and component hierarchy.
 * **[Real-Time & WebSockets](Real-Time-&-WebSockets)** — Actix-ws implementation, event broadcasting, connection state handling, and online user status tracking.
 
-### 🎮 Gaming System
+### Game System
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)** — ASCII game engine architecture, Wasmoon (Lua in WASM) execution sandbox, and game state sync.
-* **[Leaderboards & Match History](Leaderboards-&-Match-History)** — Match tracking, player progression, achievements system, and global leaderboards.
+* **[Leaderboards & Match History](Leaderboards-&-Match-History)** — Match tracking, player progression and a global leaderboard.
 
-### 🔐 User Interaction & Security Features
-* **[Authentication & Security](Authentication-&-Security)** — Session management, JWT integration, Argon2 password hashing, OAuth 2.0 (42, GitHub, Google), and 2FA (TOTP).
-* **[Discussions & Messaging](Discussions-&-Messaging)** — Public Bulletin Board discussions, direct messaging system, and real-time notification engine.
+### User Interaction & Security Features
+* **[Authentication & Security](Authentication-&-Security)** — Session management, JWT integration, Argon2 password hashing, and OAuth 2.0 (42, GitHub, Google).
+* **[Discussions & Messaging](Discussions-&-Messaging)** — Public Bulletin Board discussions, direct messaging system, and real-time notifications.
 * **[Internationalization & Accessibility](Internationalization-&-Accessibility)** — Multi-language engine (3 languages switcher) and WCAG 2.1 AA accessibility implementation.
 
-### 🛠️ Developer & API Reference
+### Developer & API Reference
 * **[Public REST API Reference](Public-REST-API-Reference)** — Public API key authorization, rate limiting, request/response models, and endpoint catalog (`/api/*`).
 * **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)** — Complete breakdown of Major/Minor modules, point calculations, implementation justifications, and team member matrix.
 * **[Contributing & Development Workflow](Contributing-Guide)** — Development guidelines, linting with ESLint/Clippy, testing with Vitest/Cargo, and PR workflow.
 
 ---
 
-## ⚡ Tech Stack At a Glance
+## Tech Stack At a Glance
 
 | Layer | Technology | Key Capabilities & Libraries |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ Welcome to the official technical documentation and developer wiki for **`ft_tra
 
 ---
 
-## 🚀 Quick Execution
+## Quick Execution
 
 Run the complete stack locally with a single command from the project root:
 
@@ -69,7 +69,7 @@ On startup, the system seeds the following test accounts:
 
 ---
 
-## 👥 Team Information
+## Team Information
 
 | Member | Login | Role & Responsibilities |
 | :--- | :--- | :--- |
@@ -80,6 +80,6 @@ On startup, the system seeds the following test accounts:
 
 ---
 
-## 📄 License & Credits
+## License & Credits
 
 Created as part of the **42 Curriculum**. Inspired by 1980s Bulletin Board Systems and vintage UNIX terminals.
