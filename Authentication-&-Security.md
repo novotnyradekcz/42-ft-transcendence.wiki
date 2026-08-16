@@ -1,10 +1,10 @@
-# 🔐 Authentication & Security
+# Authentication & Security
 
-This page provides an exhaustive technical breakdown of the security model, JWT token lifecycle, password hashing, token revocation architecture, and transport-layer security in **`ft_transcendence` (FT_BBS)**.
+This page provides a technical breakdown of the security model, JWT token lifecycle, password hashing, token revocation architecture, and transport-layer security in **`ft_transcendence` (FT_BBS)**.
 
 ---
 
-## 🛡️ Security Architecture Summary
+## Security Architecture Summary
 
 ```mermaid
 flowchart TB
@@ -35,7 +35,7 @@ flowchart TB
 
 ---
 
-## 🔑 Authentication Scheme & JWT Lifecycle
+## Authentication Scheme & JWT Lifecycle
 
 The system utilizes stateless **JSON Web Tokens (JWT)** issued by `actix-security` with dual Access/Refresh token rotation.
 
@@ -71,7 +71,7 @@ sequenceDiagram
 
 ---
 
-## 🚫 Dual-Layer Token Blacklist Architecture
+## Dual-Layer Token Blacklist Architecture
 
 When a user logs out (`POST /users/logout`) or a refresh token is spent, the token is invalidated immediately across both memory and persistent storage ([session/mod.rs](file:///Users/rano/Documents/Other/42/ft_transcendence/42-ft-transcendence/server/src/session/mod.rs)).
 
@@ -90,7 +90,7 @@ On backend startup, `load_valid_blacklisted_tokens()` executes automatically:
 
 ---
 
-## 🔒 Password Security (Argon2)
+## Password Security (Argon2)
 
 User passwords are encrypted using **Argon2** via `Argon2PasswordEncoder`:
 
@@ -100,7 +100,7 @@ User passwords are encrypted using **Argon2** via `Argon2PasswordEncoder`:
 
 ---
 
-## ⚡ WebSocket Handshake Security
+## WebSocket Handshake Security
 
 Because native browser WebSockets cannot send `Authorization` headers during HTTP handshake:
 
@@ -110,7 +110,7 @@ Because native browser WebSockets cannot send `Authorization` headers during HTT
 
 ---
 
-## 🌐 Transport Layer Security (SSL/TLS)
+## Transport Layer Security (SSL/TLS)
 
 All client-server traffic is forced over encrypted TLS channels:
 
@@ -121,7 +121,7 @@ All client-server traffic is forced over encrypted TLS channels:
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn about i18n & Accessibility in **[Internationalization & Accessibility](Internationalization-&-Accessibility)**.
 * Explore the REST API endpoints in **[Public REST API Reference](Public-REST-API-Reference)**.
 * Check out the 42 requirements in **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)**.
