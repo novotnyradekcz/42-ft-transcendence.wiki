@@ -1,10 +1,10 @@
-# 🤝 Contributing & Development Workflow
+# Contributing & Development Workflow
 
 This document outlines the development guidelines, code standards, testing practices, and Git workflow for **`ft_transcendence` (FT_BBS)**.
 
 ---
 
-## 🛠️ Local Development & Quick Execution
+## Local Development & Quick Execution
 
 ```bash
 # Clone the repository
@@ -20,7 +20,7 @@ make up
 
 ---
 
-## 🧪 Testing & Code Quality Standards
+## Testing & Code Quality Standards
 
 Before submitting a Pull Request, verify that all automated checks pass cleanly.
 
@@ -48,7 +48,7 @@ cargo clippy --all-targets --all-features
 
 ---
 
-## 🌿 Git Branching Strategy & PR Workflow
+## Git Branching Strategy & PR Workflow
 
 1. **Main Branch (`master`)**: Production-ready, stable codebase.
 2. **Feature Branches (`feature/<feature-name>`)**: All new features or refactors must be developed in dedicated feature branches (e.g. `feature/game-statistics`, `feature/online-status`).
