@@ -1,10 +1,10 @@
-# 🎨 Frontend Architecture
+# Frontend Architecture
 
 This document details the **`ft_transcendence` (FT_BBS)** client-side architecture built with **React 19**, **TypeScript**, **Vite**, and **Wasmoon (Lua WebAssembly)**.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Library / Tool | Version | Purpose |
 | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ This document details the **`ft_transcendence` (FT_BBS)** client-side architectu
 
 ---
 
-## 📂 Source Code Layout (`frontend/src`)
+## Source Code Layout (`frontend/src`)
 
 ```text
 frontend/src/
@@ -56,7 +56,7 @@ frontend/src/
 
 ---
 
-## 🏗️ State Architecture & Context Provider Hierarchy
+## State Architecture & Context Provider Hierarchy
 
 The frontend architecture uses a strict, layered Context Provider chain in `main.tsx`. Dependencies flow downward:
 
@@ -91,7 +91,7 @@ graph TD
 
 ---
 
-## 🖥️ Terminal Shell Engine & Page Routing
+## Terminal Shell Engine & Page Routing
 
 The user interface operates as an interactive UNIX terminal shell. Page navigation operates via a dual system: standard URL routes and a hierarchical breadcrumb navigation tree (`PAGE_PARENTS`).
 
@@ -137,7 +137,7 @@ When a user submits a command into the terminal prompt:
 
 ---
 
-## 🌙 Wasmoon Lua WASM Engine
+## Wasmoon Lua WASM Engine
 
 The frontend integrates **Wasmoon** (`wasmoon`), allowing Lua 5.4 code to run directly inside WebAssembly within the browser.
 
@@ -167,7 +167,7 @@ cp -f node_modules/wasmoon/dist/glue.wasm public/glue.wasm
 
 ---
 
-## ♿ Accessibility (WCAG 2.1 AA) & Internationalization (i18n)
+## Accessibility (WCAG 2.1 AA) & Internationalization (i18n)
 
 ### WCAG 2.1 AA Compliance
 * **Keyboard Focus Management**: Automatic focus restoration to terminal input line, preventing focus traps.
@@ -180,7 +180,7 @@ cp -f node_modules/wasmoon/dist/glue.wasm public/glue.wasm
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Learn about WebSockets in **[Real-Time & WebSockets](Real-Time-&-WebSockets)**.
 * Learn about the Lua game sandbox in **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)**.
 * View REST API reference in **[Public REST API Reference](Public-REST-API-Reference)**.
