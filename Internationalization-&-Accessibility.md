@@ -1,10 +1,10 @@
-# 🌐 Internationalization & Accessibility
+# Internationalization & Accessibility
 
 This document details the **Internationalization (i18n)** engine and **WCAG 2.1 AA Accessibility** compliance implementation in **`ft_transcendence` (FT_BBS)**.
 
 ---
 
-## 🌍 Internationalization (i18n) Engine
+## Internationalization (i18n) Engine
 
 The application features a lightweight, custom client-side internationalization system built with React Context ([i18n.ts](file:///Users/rano/Documents/Other/42/ft_transcendence/42-ft-transcendence/frontend/src/context/language/i18n.ts)).
 
@@ -60,7 +60,7 @@ Selection is automatically persisted in `localStorage` under key `ft_transcenden
 
 ---
 
-## ♿ Accessibility (WCAG 2.1 AA Compliance)
+## Accessibility (WCAG 2.1 AA Compliance)
 
 `ft_transcendence` is designed for full compliance with the **Web Content Accessibility Guidelines (WCAG 2.1 AA)**.
 
@@ -88,7 +88,7 @@ Selection is automatically persisted in `localStorage` under key `ft_transcenden
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 * Check out the REST API reference in **[Public REST API Reference](Public-REST-API-Reference)**.
 * Check out the 42 subject breakdown in **[42 Module Compliance Matrix](42-Module-Compliance-Matrix)**.
 * Check out contribution guidelines in **[Contributing Guide](Contributing-Guide)**.
