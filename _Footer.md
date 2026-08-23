@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[🏠 Home](Home)** • **[⚡ Quickstart](Quickstart-Guide)** • **[🚀 Installation](Installation-&-Setup)** • **[🏗️ Architecture](Architecture-Overview)** • **[📋 42 Compliance](42-Module-Compliance-Matrix)**
+**[Home](Home)** • **[Quickstart](Quickstart-Guide)** • **[Installation](Installation-&-Setup)** • **[Architecture](Architecture-Overview)** • **[42 Compliance](42-Module-Compliance-Matrix)**
 
 ---
 
