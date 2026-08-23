@@ -33,7 +33,7 @@ This document provides the formal **42 Curriculum Module Compliance Matrix** for
 | :--- | :--- | :--- | :--- |
 | **Standard User & Profile Management** | **Major** | Account registration, profile bio editing, avatar upload handling, and friends management. | `nspalevi` |
 | **Game Statistics & Match History** | **Minor** | Database table `ftt_game_history` tracking 1v1 match results, win/loss ratios, player performance metrics, and a Top 10 global leaderboard. | `rnovotny` |
-| **Remote OAuth 2.0 Authentication** | **Minor** | Single Sign-On (SSO) login integration supporting 42 Intra, GitHub, and Google OAuth 2.0 flows. | `rludvik` |
+| **Remote OAuth 2.0 Authentication** | **Minor** | Single Sign-On (SSO) login integration supporting 42 Intra and GitHub OAuth 2.0 flows. | `rludvik` |
 
 ---
 
