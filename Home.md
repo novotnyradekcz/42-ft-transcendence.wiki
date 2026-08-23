@@ -20,7 +20,7 @@ Welcome to the official technical documentation and developer wiki for **`ft_tra
 
 ### Game System
 * **[Gaming Engine & Wasmoon](Gaming-Engine-&-Wasmoon)** — ASCII game engine architecture, Wasmoon (Lua in WASM) execution sandbox, and game state sync.
-* **[Leaderboards & Match History](Leaderboards-&-Match-History)** — Match tracking, player progression and a global leaderboard.
+* **[Match History, Leaderboard & Achievements](Match-History,-Leaderboard-&-Achievements)** — Match tracking, player progression (achievements) and a global leaderboard.
 * **[Writing Custom Lua Games](Writing-Custom-Lua-Games)** — How to create custom Lua scripts to be compiled into playable games.
 
 ### User Interaction & Security Features
